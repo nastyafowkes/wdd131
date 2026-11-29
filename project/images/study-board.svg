@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="520" viewBox="0 0 620 520">
+<rect x="16" y="14" width="588" height="492" rx="42" fill="#eaf1ff"/>
+<circle cx="512" cy="96" r="59" fill="#d0e0ff"/><circle cx="105" cy="408" r="67" fill="#d8f6e9"/>
+<g transform="rotate(-7 300 260)"><rect x="106" y="92" width="354" height="345" rx="20" fill="#d0dbed"/><rect x="99" y="83" width="354" height="345" rx="20" fill="#fff"/>
+<rect x="99" y="83" width="354" height="57" rx="20" fill="#2563eb"/><rect x="99" y="115" width="354" height="25" fill="#2563eb"/>
+<circle cx="124" cy="111" r="5" fill="#fff"/><circle cx="142" cy="111" r="5" fill="#bfdbfe"/><circle cx="160" cy="111" r="5" fill="#bfdbfe"/>
+<text x="124" y="184" font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#52617b">TODAY'S LITTLE WIN</text>
+<text x="124" y="231" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#14243f">I can do this.</text>
+<text x="124" y="264" font-family="Arial,sans-serif" font-size="17" fill="#52617b">One new word at a time.</text>
+<path d="M125 294h262M125 326h262M125 358h183" stroke="#e6ecf5" stroke-width="2"/>
+<rect x="124" y="375" width="137" height="30" rx="15" fill="#dcfce7"/><text x="139" y="395" font-family="Arial,sans-serif" font-size="13" fill="#14532d">Small steps count</text></g>
+<g transform="rotate(7 480 300)"><rect x="404" y="259" width="162" height="139" rx="18" fill="#fff" stroke="#dce5f2" stroke-width="2"/>
+<circle cx="438" cy="291" r="15" fill="#d8f6e9"/><path d="m431 291 5 5 10-11" fill="none" stroke="#167349" stroke-width="3" stroke-linecap="round"/>
+<text x="423" y="332" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#14243f">Hello, world!</text><text x="423" y="360" font-family="Arial,sans-serif" font-size="14" fill="#52617b">Let's talk English.</text></g>
+<g transform="rotate(-10 99 165)"><rect x="40" y="145" width="137" height="59" rx="16" fill="#14243f"/><text x="59" y="181" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="white">Let's learn</text></g>
+<path d="m492 180 12-24 12 24 25 5-19 17 4 26-22-13-23 13 5-26-19-17z" fill="#f6c95d"/>
+<path d="M51 301v24m-12-12h24M548 430v20m-10-10h20" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Take a six-question beginner English quiz, save your best score, and create a realistic personal study routine on your device.">
+<meta name="author" content="Anastasia Fowkes">
+<meta name="theme-color" content="#2563eb">
+<title>Practice and your study plan | Easy English with Anastasia</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/english.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<script src="scripts/english.js" defer></script>
+</head>
+<body data-page="practice">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ee<span>.</span></span><span>Easy English<span class="brand-sub">with Anastasia</span></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+<nav id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="vocabulary.html">Vocabulary</a><a href="grammar.html">Grammar</a><a href="practice.html" aria-current="page">Practice</a><a class="nav-cta" href="practice.html#study-plan">My study plan <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main"><section class="page-intro container"><p class="eyebrow">A LITTLE PRACTICE GOES A LONG WAY</p><h1>Give your English a little stretch.</h1><p>Six questions. Useful feedback. A small step forward.<br>It's practice, so mistakes are welcome here.</p></section><section class="container practice-grid section-top"><div class="quiz-panel" role="region" aria-labelledby="quiz-title"><div class="quiz-top"><span class="label">THE EVERYDAY ENGLISH QUIZ</span><span id="quiz-step">Ready when you are</span></div><h2 id="quiz-title">Let's see what you know.</h2><p id="quiz-description">Try vocabulary and sentence patterns from the lessons. Your best score is saved on this device.</p><div id="quiz-area"><button class="button" id="start-quiz" type="button">Start the quiz <span aria-hidden="true">→</span></button></div><noscript><p>Enable JavaScript to take the quiz and save your progress.</p></noscript></div><aside class="progress-card"><p class="eyebrow">YOUR LITTLE WINS</p><h2>Your progress</h2><div class="stat"><strong id="best-score">—</strong><span>Best quiz score</span></div><div class="stat"><strong id="attempt-count">0</strong><span>Quizzes completed</span></div><div class="stat"><strong id="progress-saved">0</strong><span>Words saved for later</span></div><p class="small">Progress stays in this browser. It isn't shared or synced to another device.</p></aside></section><section class="section container" id="study-plan"><div class="planner-grid"><div><p class="eyebrow">MAKE IT A HABIT</p><h2>A small plan.<br>A good place to start.</h2><p>Choose something realistic. Your plan is saved only in this browser, so you can return to it when you need a nudge.</p><div class="small-tip"><strong>Start with ten minutes.</strong><p>Five minutes for new words. Three minutes for sentences. Two minutes to say them aloud.</p></div></div><form id="plan-form" class="plan-form"><p class="small">All fields are required.</p><label for="learner-name">What should we call you?</label><input id="learner-name" name="learnerName" type="text" autocomplete="given-name" maxlength="40" required><label for="learning-focus">What would you like to focus on?</label><select id="learning-focus" name="focus" required><option value="" disabled selected>Choose your focus</option><option value="vocabulary">Everyday vocabulary</option><option value="grammar">Simple grammar</option><option value="speaking">Speaking confidence</option></select><fieldset><legend>How many minutes can you practise each day?</legend><div class="radio-row"><label><input type="radio" name="minutes" value="5" required> 5 min</label><label><input type="radio" name="minutes" value="10"> 10 min</label><label><input type="radio" name="minutes" value="15"> 15 min</label></div></fieldset><button class="button" type="submit">Save my study plan <span aria-hidden="true">↗</span></button><p id="plan-result" class="plan-result" role="status"></p><button id="clear-plan" class="text-button" type="button" hidden>Remove my saved plan</button></form></div></section></main>
+<footer class="site-footer"><div class="container footer-top"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ee<span>.</span></span><span>Easy English<span class="brand-sub">with Anastasia</span></span></a><p>A little English. A little confidence.<br>A new possibility every day.</p><div><a href="references.html">References</a><a href="siteplan.html">Site plan</a></div></div><div class="container footer-bottom"><p>© <span id="year">2026</span> Anastasia Fowkes</p><p>Made for curious learners. Start small, keep going.</p></div></footer>
+</body></html>
